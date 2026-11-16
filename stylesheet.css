@@ -65,7 +65,7 @@ h1 {
     display: block;
 }
 
-.gitlink:hover {
+a:hover {
     color: var(--hover-red);
 }
 
