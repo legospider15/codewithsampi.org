@@ -15,6 +15,10 @@ a {
     color: var(--red);
 }
 
+a:hover {
+    color: var(--hover-red);
+}
+
 header {
     display: flex;
     align-items: center;
@@ -65,7 +69,7 @@ h1 {
     display: block;
 }
 
-a:hover {
+.gitlink:hover {
     color: var(--hover-red);
 }
 
@@ -136,6 +140,7 @@ a:hover {
 .download:hover,
 .link a:hover,
 .top:hover {
+    color: white;
     background-color: var(--hover-red);
 }
 
