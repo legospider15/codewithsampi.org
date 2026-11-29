@@ -49,7 +49,7 @@ say(x)
         </code></pre>
 
          <p class="max_size">
-           When naming a variable in Sampi, there are some rules. It can have only lower
+           When naming a variable in Sampi, there are some rules. It can use only lower
            case letters, upper case letters, numbers, and underscores (_). It cannot be one of Sampi's
            keywords. Keywords are just special words that do things. When naming a variable
            in Sampi, we ask you to use <strong>snake_case</strong>. That is when you use underscores
@@ -57,12 +57,12 @@ say(x)
         </p>
 
         <br>
-        <h3>Glue</h3>
+        <h3 translate="no">Glue</h3>
 
         <p class="max_size">
             Sometimes when making a variable, you don't want it to change. It is not really a 
             variable if it can't change, but it is useful for stuff like constants (pi, e) and the 
-            name of a player. This is when you use the glue keyword. The glue keyword means you can't change
+            name of a player. This is when you use the <code>glue</code> keyword. The <code>glue</code> keyword means you can't change
             its value.
         </p>
 
@@ -80,7 +80,7 @@ glue pi to 3.14
 
         <p class="max_size">
             These are not variables, but are very useful to have. Commets are ignored while running,
-            and can be used to document code. Commets are made with "//".
+            and can be used to document code. Commets are made with <code>//</code>.
         </p>
 
         <pre><code>
@@ -89,10 +89,10 @@ glue pi to 3.14
         </code></pre>
 
         <p class="max_size">
-            There are also block comments, which can span multipule lines. Block commenst are made with "#".
+            There are also block comments, which can span multiple lines. Block commenst are made with <code>#</code>.
         </p>
 
-                <pre><code>
+        <pre><code>
 # this code is to set up all the constants.
 these will be used later in the program #
 
@@ -102,10 +102,10 @@ glue e to 2.71
         </code></pre>
 
         <p class="max_size">
-            Commets can also be used to stop code from running during testing.
+            Comments can also be used to stop code from running during testing.
         </p>
 
-                <pre><code>
+        <pre><code>
 set player_x to 1
 
 #

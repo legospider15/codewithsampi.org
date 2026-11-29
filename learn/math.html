@@ -42,9 +42,9 @@
         <br>
 
         <p class="max_size">
-            Math in Sampi is strange. ~3 gives -3. You can't simply use -3. The biggest change is the loss of the order
-            of operations. Normally, 2 + 3 * 4 will return 14 (2 + (3 * 4)), but in Sampi, it just goes left to right, so 
-            2 + 3 * 4 is 20 ((2 + 3) * 4). This is very important when chaining conditions. These are the comparisons and how to
+            Math in Sampi is a littel strange. <code>~3</code> gives <code>-3</code>. You can't simply use <code>-3</code>. The biggest change is the loss of the order
+            of operations. Normally, <code>2 + 3 * 4</code> will return 14 (2 + (3 * 4)), but in Sampi, it just goes left to right, so 
+            <code>2 + 3 * 4</code> is 20 ((2 + 3) * 4). This is very important when chaining conditions. These are the comparisons and how to
             chain them.
         </p>
 
@@ -76,8 +76,8 @@ say(1 = 1 and 2 = 2)
         </code></pre>
         
         <p class="max_size">
-            You will get an error! But why? It is because instead of doing it like this: (1 = 1) and (2 = 2),
-            it evaluates it this way: ((1 = 1) and 2) = 2. It tries to see if 1 = 1 and 2, which is invalid. The 
+            You will get an error! But why? It is because instead of doing it like this: <code>(1 = 1) and (2 = 2)</code>,
+            Sampi evaluates it this way: <code>((1 = 1) and 2) = 2</code>. It tries to see if <code>1 = 1 and 2</code>, which is invalid. The 
             fix is to run:
         </p>
 
@@ -86,7 +86,7 @@ say(1 = 1 and (2 = 2))
         </code></pre>
 
         <p class="max_size">
-            Now it evaluates the code: (1 = 1) and (2 = 2), which is what we want! When chaining comparisons,
+            Now it evaluates the code: <code>(1 = 1) and (2 = 2)</code>, which is what we want! When chaining comparisons,
             always use parentheses.
         </p>
 

@@ -41,7 +41,7 @@ end
 
         <p class="max_size">
             Now if x is anything other than 1, it won't say anything! But if you don't change the code 
-            directly, it will still always say the same thing! This is why we need user input. The ask()
+            directly, it will still always say the same thing! This is why we need <strong>user input</strong>. The <code>ask()</code>
             command allows the computer to get information from you.
         </p>
 
@@ -56,8 +56,8 @@ end
         </code></pre>
 
          <p class="max_size">
-            If you type "green", it says, "That's my favourite too!", but if you type anything else, it says,
-            "That is a fun colour."! The same program is now giving different outputs! The <strong>else</strong> tells the 
+            If you type <code>green</code>, it says, <code>That's my favourite too!</code>, but if you type anything else, it says,
+            <code>That is a fun colour.</code>! The same program is now giving different outputs! The <code>else</code> tells the 
             computer: If the condition is not true, then do this. You can also chain if and else together to
             make more complex decisions.
         </p>
@@ -75,8 +75,8 @@ end
         </code></pre>
 
         <p class="max_size">
-            <strong>number(ask("Give me a number. "))</strong> turns what you type from a <strong>string</strong> to a <strong>number</strong>. A string is text,
-            like "hello", or "world", and number is a value like 1, 5.7, or 3. Since "4" is a string (see the double quotes),
+            <code>number(ask("Give me a number. "))</code> turns what you type from a <strong>string</strong> to a <strong>number</strong>. A string is text,
+            like <code>"hello"</code>, or <code>"world"</code>, and number is a value like <code>1</code>, <code>5.7</code>, or <code>3</code>. Since <code>"4"</code> is a string (see the double quotes),
             it need to be coverted to a number to be compared with 0. This also works the other way:
         </p>
 
@@ -85,7 +85,7 @@ string(3)
         </code></pre>
 
         <p class="max_size">
-            will make 3 into "3".
+            will make <code>3</code> into <code>"3"</code>.
         </p>
 
         <h1>Switch Statements (and big O)</h1>
@@ -118,7 +118,7 @@ end
             It is fine, but kind of messy, and can be slow. In programming, we use something called <strong>big O notation</strong>. 
             Big O notation is used to display how long something takes to run in the <strong>worst case scenario</strong>. 
             Big O scales with the size of the thing you are measuring. Lets apply it to the example. Sampi looks through if statements one condition
-            at a time, so if "day" is set to "Saturday", it will take 7 checks. This is called O(n). The "O" shows it is using big O notation, and the 
+            at a time, so if <code>day</code> is set to <code>"Saturday"</code>, it will take 7 checks. This is called O(n). The "O" shows it is using big O notation, and the 
             (n) shows how it scales. With 18 days, the worst case scenario is 18, when if there are only 4, the longest it could take is 4 checks. So "n" is the number
             of things, and since it is just an "n", it means it takes n numeber of check at worst. There or fun ones like O(2n), O(n²), and O(√n), but they are rare.
         </p>
@@ -153,7 +153,7 @@ end
         <br>
 
         <p class="max_size">
-            You can you ":" to be the default code, just make sure it comes last. And "or" can be used to have mutiple inputs run the same code.
+            You can you <code>:</code> to be the default code, just make sure it comes last. And <code>or</code> can be used to have mutiple inputs run the same code.
         </p>
 
         <pre><code>
@@ -171,7 +171,7 @@ end
 
         <br>
 
-        <h2>The Limmits of "find"</h2>
+        <h2>The Limmits of <span translate="no">find</span></h2>
 
         <p class="max_size">
             Find is not prefect, and has <strong>lots of limmits</strong>. You can only test againts String or Number literals, and negitve numbers are
