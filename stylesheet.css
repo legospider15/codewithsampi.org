@@ -51,7 +51,7 @@ h1 {
     gap: 20px;
 }
 
-.flex img {
+.flex img.download {
     width: 300px;
     height: auto;
     flex-shrink: 0;
@@ -78,6 +78,7 @@ h1 {
     border-color: var(--red);
     border-width: 2px;
     border-style: solid;
+    width: 300px;
 }
 
 .download {
@@ -179,4 +180,8 @@ pre {
 
 code:not(pre code) {
     padding: 2px;
+}
+
+.logo_showcase {
+    width: 100px;
 }
